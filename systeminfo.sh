@@ -1,10 +1,5 @@
 #!/bin/bash
 
-# ==========================================================
-# Project : System Information Reporter
-# Course  : Operating System Lab
-# Language: Bash Shell Scripting
-# ==========================================================
 
 display_header() {
     clear
